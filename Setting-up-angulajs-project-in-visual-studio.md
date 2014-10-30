@@ -1,7 +1,7 @@
 There are two reasons why I chose visual studio for developing my angular project
 
 1. I am an ASP .NET MVC developer. Naturally, I love visual studio. So I wanted to use visual studio for my angular     Js project. It does not provide great intellisense for angular as many other editors do but as my main objective was to learn angular, it actually was better this way.
-2. Git extension in visual studio 2013. Since I am well aware of TFS, learning git from the same interface was easier.
+2. Git extension in visual studio 2013. Since I am well aware of TFS, learning git from similar interface was easier.
 
 ### Steps for creating the project
 1. Create an empty ASP .NET web application project.
