@@ -15,3 +15,4 @@
 |11.| User should be able to see activities of selected Team mate|OPEN |
 |12.| User should be able to filter activities of selected team mate by selecting a board|OPEN |
 |13.| User should be able to select a board, and view corresponding activity chart (chart : No of Activities against members)|OPEN |
+|14.| User should be able to see a burndown chart of the estimated cards | IN PROGRESS |
