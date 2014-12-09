@@ -9,7 +9,7 @@
 |5. |User should be able to see his personal mentions| DONE|
 |6. |User should be able to see his personal activities and notifications| IN PROGRESS
 |7. |User should be able to see his due cards on a calendar| DONE |
-|8. |User should be able to filter his data by selecting  a specific board|IN PROGRESS|
+|8. |User should be able to filter his data by selecting  a specific board|DONE|
 |9.| User should be able to see the carousel of members he is connected via his boards|OPEN |
 |10.| User should be able to select a Team mate.|OPEN |
 |11.| User should be able to see activities of selected Team mate|OPEN |
